@@ -88,7 +88,7 @@ export const SplOfferData = [
 export const paginationItems = [
   {
     _id: 1001,
-    img: spfOne,
+    img: "https://images.pexels.com/photos/1124465/pexels-photo-1124465.jpeg?_gl=1*y41657*_ga*MTU3Mjk2MTgwOS4xNzYzNTc2NDI5*_ga_8JE65Q40S6*czE3NjM1NzY0MjgkbzEkZzEkdDE3NjM1NzcxMzgkajQxJGwwJGgw",
     productName: "Cap for Boys",
     price: "35.00",
     color: "Blank and White",
@@ -497,6 +497,15 @@ export const paginationItems = [
     img: spfOne,
     productName: "Cap for Boys",
     price: "35.00",
+    color: "Blank and White",
+    badge: true,
+    des: "Lorem ipsum dolor sit amet consectetur adipisicing elit. Hic excepturi quibusdam odio deleniti reprehenderit facilis.",
+  },
+  {
+    _id: 1047,
+    img:"https://images.pexels.com/photos/190819/pexels-photo-190819.jpeg?_gl=1*q8drje*_ga*MTU3Mjk2MTgwOS4xNzYzNTc2NDI5*_ga_8JE65Q40S6*czE3NjM1NzY0MjgkbzEkZzEkdDE3NjM1NzY0NjckajIxJGwwJGgw" ,
+    productName: "Watchfor Boys",
+    price: "100.00",
     color: "Blank and White",
     badge: true,
     des: "Lorem ipsum dolor sit amet consectetur adipisicing elit. Hic excepturi quibusdam odio deleniti reprehenderit facilis.",
